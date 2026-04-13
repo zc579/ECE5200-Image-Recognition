@@ -1,0 +1,20 @@
+# Data
+*.npz
+*.npy
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Submissions / outputs
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Misc
+.DS_Store
